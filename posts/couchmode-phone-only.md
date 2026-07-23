@@ -5,6 +5,8 @@ date: 2026-07-22
 description: No IDE, no dev environment, no hand-typed code. How Couchmode came together.
 ---
 
+![Couchmode logo](/images/couchmode-logo.png)
+
 I like watching TV shows. New ones as they come out, and old favorites I go
 back to. I used to keep track of it all in my notes app. What I'd seen, what
 season I was on, what was worth a rewatch. It worked, but barely. So I built
@@ -16,6 +18,8 @@ phone. No laptop, no IDE, no dev environment. Just Claude Code mobile.
 The loop was simple. Prompt for a feature, check the PR preview on Vercel,
 prompt again. No local build, no simulator. Merge to release, and it deploys
 on Vercel automatically.
+
+![The Couchmode sign-in screen](/images/couchmode-screenshot.png)
 
 Worth being clear about what "phone-only" actually meant. Claude Code and
 ChatGPT both now have remote control features that let you drive a laptop
